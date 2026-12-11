@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="shortcut icon" href="img/R.ico" type="image/x-icon">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baghdadi Beef Pulao</title>
+<meta name="claude:search" content="A dark, cinematic scroll-driven restaurant website for a restaurant called Baghdadi Beef Pulao. Scrolling plays animations: dishes burst into flying ingredients, giant dish names roll in letter by letter, a copper handi lifts its lid in a cloud of steam and rice, and a fire section counts up to 480°C. It resembles an award-style food landing page with a menu, spice list and booking footer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Plan: near-black stage, cream ink, saffron gold accents; chunky soft serif for hero words, Instrument Serif for editorial, DM Mono for labels. Every section is scroll-scrubbed. */
+:root{--bg:#070605;--ink:#f3ece1;--dim:#8d8477;--faint:#3a352f;--gold:#f0b232;--orange:#e8692c;--line:rgba(243,236,225,.12);--serif:"Instrument Serif",Georgia,serif;--fat:"Fraunces","Cooper Black",Georgia,serif;--mono:"DM Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--serif);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.mono{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.it{font-style:italic;color:var(--gold)}
+.scene{position:relative}.sticky{position:sticky;top:0;height:100vh;overflow:hidden}
+svg{display:block;overflow:visible}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gRice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#e3d5b8"/></linearGradient>
+<linearGradient id="gSaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd35a"/><stop offset="1" stop-color="#e8820f"/></linearGradient>
+<linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a6dc62"/><stop offset="1" stop-color="#356f1d"/></linearGradient>
+<linearGradient id="gCard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9d47f"/><stop offset="1" stop-color="#5f7a28"/></linearGradient>
+<linearGradient id="gBlackCard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5a42"/><stop offset="1" stop-color="#24160d"/></linearGradient>
+<linearGradient id="gAnise" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a35d2b"/><stop offset="1" stop-color="#3b1a0a"/></linearGradient>
+<linearGradient id="gChili" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#a3110a"/><stop offset=".6" stop-color="#ff4426"/><stop offset="1" stop-color="#c81a0c"/></linearGradient>
+<radialGradient id="gMeat" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#e0843f"/><stop offset=".55" stop-color="#94330f"/><stop offset="1" stop-color="#3b1004"/></radialGradient>
+<linearGradient id="gCashew" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e6bd"/><stop offset="1" stop-color="#c4914f"/></linearGradient>
+<radialGradient id="gTomato" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#ff7a5c"/><stop offset="1" stop-color="#b8180c"/></radialGradient>
+<linearGradient id="gGarlic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#dccbaa"/></linearGradient>
+<linearGradient id="gOnion" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b6d4"/><stop offset="1" stop-color="#93356c"/></linearGradient>
+<radialGradient id="gLemon" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff6b0"/><stop offset="1" stop-color="#f0bd12"/></radialGradient>
+<linearGradient id="gPaneer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4d6"/><stop offset="1" stop-color="#e9b46a"/></linearGradient>
+<linearGradient id="gCaps" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9bd856"/><stop offset="1" stop-color="#2a6f18"/></linearGradient>
+<linearGradient id="gCinn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4824a"/><stop offset="1" stop-color="#6a2f10"/></linearGradient>
+<linearGradient id="gBay" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8d09a"/><stop offset="1" stop-color="#7e7840"/></linearGradient>
+<linearGradient id="gPetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ab8"/><stop offset="1" stop-color="#b81c50"/></linearGradient>
+<linearGradient id="gCopper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a1806"/><stop offset=".22" stop-color="#b9561f"/><stop offset=".42" stop-color="#ffbd7a"/><stop offset=".58" stop-color="#d06a2a"/><stop offset=".85" stop-color="#6a240a"/><stop offset="1" stop-color="#2e0e03"/></linearGradient>
+<linearGradient id="gCopperRim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd7a0"/><stop offset="1" stop-color="#8a3e14"/></linearGradient>
+<linearGradient id="gCopperDark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a1205"/><stop offset=".45" stop-color="#d2864a"/><stop offset="1" stop-color="#3a1205"/></linearGradient>
+<linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a4a4a"/><stop offset=".45" stop-color="#e9e9e9"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient>
+<radialGradient id="gCurry" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#ffb04a"/><stop offset=".6" stop-color="#e3601a"/><stop offset="1" stop-color="#9a330a"/></radialGradient>
+<radialGradient id="gTandoori" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ff9a52"/><stop offset=".5" stop-color="#cf3d16"/><stop offset="1" stop-color="#6e1604"/></radialGradient>
+<linearGradient id="gKebab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b66a38"/><stop offset=".5" stop-color="#5e2c12"/><stop offset="1" stop-color="#2a1206"/></linearGradient>
+<linearGradient id="gClay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c0a09"/><stop offset=".4" stop-color="#4a413b"/><stop offset="1" stop-color="#0c0a09"/></linearGradient>
+<radialGradient id="gDal" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#8a4420"/><stop offset="1" stop-color="#2e1005"/></radialGradient>
+<radialGradient id="gNaan" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#fbedc8"/><stop offset=".7" stop-color="#e6c08a"/><stop offset="1" stop-color="#ad7840"/></radialGradient>
+<linearGradient id="gLassi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8940f"/><stop offset=".4" stop-color="#ffd468"/><stop offset="1" stop-color="#d9820c"/></linearGradient>
+<radialGradient id="gShadow"><stop offset="0" stop-color="#000" stop-opacity=".75"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<radialGradient id="gPlate" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#2c2622"/><stop offset="1" stop-color="#0b0908"/></radialGradient>
+</defs>
+</svg>
+
+<!-- ================= NAV + CURSOR ================= -->
+<style>
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;pointer-events:none;opacity:0;transform:translateY(-12px);transition:opacity .6s,transform .6s}
+.nav.on{opacity:1;transform:none;pointer-events:auto}
+.nav .logo{font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--ink);display:flex;gap:10px;align-items:center}
+.nav .logo i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);display:block}
+.nav .links{display:flex;gap:28px}
+.nav a{color:var(--dim);text-decoration:none;transition:color .3s}.nav a:hover{color:var(--ink)}
+.nav .book{border:1px solid var(--line);padding:9px 16px;border-radius:99px;color:var(--ink)}
+.cursor{position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--gold);z-index:100;pointer-events:none;transition:width .3s,height .3s,margin .3s,opacity .3s;mix-blend-mode:normal;opacity:0;box-shadow:0 0 18px rgba(240,178,50,.5)}
+.cursor.big{width:46px;height:46px;margin:-23px 0 0 -23px;background:rgba(240,178,50,.2);border:1px solid var(--gold)}
+@media (max-width:760px){.nav .links{display:none}}
+@media (hover:none){.cursor{display:none}}
+</style>
+<nav class="nav" id="nav"><div class="logo"><i></i>BAGHDADI BEEF PULAO</div><div class="links mono"><a href="#story">The dum</a><a href="#spices">Spices</a><a href="#table">Menu</a><a href="#fire">Fire</a></div><a class="book mono" href="#visit">Book a table</a></nav>
+<div class="cursor" id="cursor"></div>
+
+<!-- ================= 1. MENU CAROUSEL ================= -->
+<style>
+#menu{height:900vh}
+.m-glow{position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 48%,rgba(120,50,15,.28),transparent 70%),radial-gradient(40% 30% at 50% 95%,rgba(240,140,80,.08),transparent)}
+.m-top{position:absolute;left:5vw;top:5.5vh;z-index:6;display:flex;gap:18px;align-items:center}
+.demo{border:1px solid var(--faint);border-radius:99px;padding:3px 8px;font-size:8.5px;color:var(--dim)}
+.m-info{position:absolute;left:5vw;top:12vh;width:min(290px,30vw);height:40vh;z-index:6}
+.m-item{position:absolute;inset:0;pointer-events:none}
+.m-item>*{opacity:0;transform:translateY(22px);filter:blur(6px);transition:opacity .55s,transform .7s cubic-bezier(.2,.7,.2,1),filter .55s}
+.m-item.on>*{opacity:1;transform:none;filter:none;pointer-events:auto}
+.m-item.on>:nth-child(2){transition-delay:.05s}.m-item.on>:nth-child(3){transition-delay:.1s}.m-item.on>:nth-child(4){transition-delay:.15s}.m-item.on>:nth-child(5){transition-delay:.2s}
+.m-num{font-family:var(--fat);font-style:italic;font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(40px,4.6vw,66px);color:var(--orange);line-height:1;display:flex;gap:6px;align-items:flex-start}
+.m-num small{font-family:var(--mono);font-style:normal;font-size:9px;letter-spacing:.2em;color:var(--dim);margin-top:8px}
+.m-sub{margin:10px 0 8px}
+.m-name{font-size:clamp(26px,2.6vw,38px);line-height:.98}
+.m-name em{display:block;color:var(--orange)}
+.m-desc{font-family:var(--mono);font-size:10px;line-height:1.7;color:var(--dim);margin-top:12px;max-width:250px;letter-spacing:.02em}
+.m-price{display:flex;gap:14px;align-items:baseline;margin-top:14px;font-size:20px}
+.m-price a{font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--faint);padding-bottom:3px}
+.m-stage{position:absolute;left:50%;top:44%;width:min(66vw,900px);height:min(62vh,620px);transform:translate(-50%,-50%);z-index:3}
+.dish{position:absolute;inset:0;opacity:0}
+.dish .art,.dish .splash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.dish .art{width:68%;z-index:2;will-change:transform,opacity,filter}
+.dish .art.photo{width:auto;height:128%;aspect-ratio:1/1;top:54%}
+.ph{position:absolute;inset:0;will-change:transform,opacity,filter}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.core img{-webkit-mask-image:radial-gradient(circle at 50% 54%,#000 34%,transparent 54%);mask-image:radial-gradient(circle at 50% 54%,#000 34%,transparent 54%)}
+.ph.ring img{-webkit-mask-image:radial-gradient(circle at 50% 54%,transparent 32%,#000 48%,#000 56%,transparent 70%);mask-image:radial-gradient(circle at 50% 54%,transparent 32%,#000 48%,#000 56%,transparent 70%)}
+.feather{-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 45%,transparent 70%);mask-image:radial-gradient(circle at 50% 50%,#000 45%,transparent 70%)}
+.dish .splash{width:86%;z-index:1;top:40%;opacity:0}
+.pts{position:absolute;left:50%;top:50%;width:0;height:0}
+.pts.back{z-index:0}.pts.front{z-index:3}
+.pt{position:absolute;left:0;top:0;will-change:transform,opacity;opacity:0}
+.pt svg{width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.55))}
+.m-badge{position:absolute;left:70%;top:17vh;width:62px;height:62px;z-index:6}
+.m-badge .ring{position:absolute;inset:0;animation:spin 14s linear infinite}
+.m-badge .core{position:absolute;inset:19px;border-radius:50%;background:#1a120b;border:1px solid rgba(232,105,44,.5);display:grid;place-items:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.m-nav{position:absolute;right:4vw;top:16vh;list-style:none;z-index:6;display:grid;gap:9px;font-size:8.5px}
+.m-nav li{display:flex;gap:10px;align-items:center;transition:color .4s;cursor:pointer}
+.m-nav li i{width:0;height:1px;background:var(--gold);transition:width .4s}
+.m-nav li.on{color:var(--ink)}.m-nav li.on i{width:14px}
+.m-nav .h{color:var(--faint);margin-bottom:4px}
+.m-words{position:absolute;left:0;right:0;bottom:6.5vh;height:clamp(80px,15vw,250px);z-index:4;pointer-events:none}
+.m-word{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap;font-family:var(--fat);font-weight:900;font-variation-settings:"SOFT" 100,"opsz" 144,"WONK" 1;font-size:clamp(78px,15vw,250px);line-height:.86;letter-spacing:-.02em}
+.m-word span{display:inline-block;background:linear-gradient(180deg,#fff7ea 18%,#f4d3b8 55%,#dc8f6c 92%);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;will-change:transform,opacity,filter}
+.m-foot{position:absolute;left:5vw;right:5vw;bottom:2.4vh;display:flex;align-items:center;gap:18px;z-index:6}
+.m-bar{flex:1;height:1px;background:var(--faint);position:relative}
+.m-bar i{position:absolute;left:0;top:0;height:1px;background:linear-gradient(90deg,var(--orange),var(--gold));width:0}
+@media (max-width:760px){
+ .m-info{left:6vw;top:9vh;width:70vw}.m-desc{display:none}.m-nav,.m-badge{display:none}
+ .m-stage{width:96vw;height:52vh;top:50%}.dish .art{width:78%}.dish .art.tall{width:40%}
+ .m-words{bottom:8vh}.m-word{font-size:20vw}
+}
+</style>
+<section class="scene" id="menu">
+ <div class="sticky">
+  <div class="m-glow"></div>
+  <div class="m-top mono">Est. 1998 · Hyderabadi dum kitchen <span class="demo">Sample menu</span></div>
+  <div class="m-info" id="mInfo"></div>
+  <div class="m-stage" id="mStage"></div>
+  <div class="m-badge" aria-hidden="true">
+   <svg class="ring" viewBox="0 0 100 100"><defs><path id="badgeP" d="M50 50 m-40 0 a40 40 0 1 1 80 0 a40 40 0 1 1 -80 0"/></defs><text font-family="DM Mono,monospace" font-size="9.5" letter-spacing="2.6" fill="#8d8477"><textPath href="#badgeP">SLOW COOKED ✦ DUM PUKHT ✦ SINCE 1998 ✦</textPath></text></svg>
+   <div class="core"><svg width="12" height="14" viewBox="0 0 12 14"><path d="M6 0C7 3 11 5 11 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3C5 6 4 3 6 0Z" fill="#e8692c"/></svg></div>
+  </div>
+  <ul class="m-nav mono" id="mNav"><li class="h">The menu</li></ul>
+  <div class="m-words" id="mWords"></div>
+  <div class="m-foot"><span class="mono">Scroll to explore the menu</span><div class="m-bar"><i id="mBar"></i></div><span class="mono" id="mCount">01 / 08</span></div>
+ </div>
+</section>
+
+<!-- ================= 2. MARQUEE ================= -->
+<style>
+.marq{padding:9vh 0 6vh;overflow:hidden;border-top:1px solid var(--line)}
+.mq-row{display:flex;width:max-content;animation:mq 38s linear infinite;align-items:center}
+.mq-row.rev{animation-direction:reverse;animation-duration:44s;margin-top:1.2vh}
+.mq-row span{font-size:clamp(42px,6.4vw,104px);line-height:1.05;padding:0 .28em;white-space:nowrap}
+.mq-row b{color:var(--gold);font-size:.32em;font-weight:400}
+.mq-row .g{color:var(--gold)}.mq-row .d{color:#5a5248;font-style:italic}.mq-row .o{font-style:italic;color:transparent;-webkit-text-stroke:1px #7b6d5a}
+.mq-row.rev span{font-size:clamp(30px,4.4vw,72px)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<section class="marq" aria-label="What goes in">
+ <div class="mq-row" id="mq1"></div>
+ <div class="mq-row rev" id="mq2"></div>
+</section>
+
+<!-- ================= 3. STORY ================= -->
+<style>
+#story{height:260vh}
+.st-wrap{position:absolute;left:6vw;right:6vw;top:50%;transform:translateY(-50%)}
+.st-lab{margin-bottom:4vh}
+.st-text{font-size:clamp(28px,4vw,62px);line-height:1.12;letter-spacing:-.01em;max-width:1250px}
+.st-text .w{opacity:.12;transition:opacity .25s}
+.st-text .w.on{opacity:1}
+.st-text .it{font-style:italic}
+.pill{display:inline-block;width:1.9em;height:.92em;border-radius:99px;overflow:hidden;vertical-align:-.08em;margin:0 .12em;background:#1d140d;border:1px solid rgba(240,178,50,.25)}
+.pill svg{width:100%;height:100%}
+</style>
+<section class="scene" id="story">
+ <div class="sticky"><div class="st-wrap"><div class="st-lab mono">01 — How the dum works</div><p class="st-text" id="stText"></p></div></div>
+</section>
+
+<!-- ================= 4. PROCESS (horizontal) ================= -->
+<style>
+#process{height:420vh}
+.pr-track{position:absolute;left:0;top:0;height:100%;display:flex;align-items:center;gap:3vw;padding-left:6vw;will-change:transform}
+.pr-head{flex:0 0 auto;width:min(420px,70vw)}
+.pr-head h2{font-weight:400;font-size:clamp(40px,4.8vw,78px);line-height:.98;letter-spacing:-.015em}
+.pr-head p{font-family:var(--mono);font-size:10.5px;line-height:1.8;color:var(--dim);margin-top:24px;max-width:300px}
+.pr-card{flex:0 0 auto;width:min(26vw,380px);min-width:250px}
+.pr-img{height:min(56vh,520px);border-radius:4px;overflow:hidden;position:relative;background:#0e0b09}
+.pr-img .in{position:absolute;inset:-6% -14%;will-change:transform}
+.pr-img svg{width:100%;height:100%}
+.pr-cap{display:flex;align-items:baseline;gap:12px;margin-top:16px}
+.pr-cap .n{font-family:var(--fat);font-style:italic;font-weight:300;font-size:38px;color:var(--gold)}
+.pr-cap .t{font-size:22px}.pr-cap .ln{flex:1;height:1px;background:var(--faint)}
+.pr-card p{font-family:var(--mono);font-size:10px;line-height:1.7;color:var(--dim);margin-top:8px;max-width:300px}
+.pr-card:nth-child(odd) .pr-img{height:min(48vh,440px)}
+.pr-end{flex:0 0 12vw}
+</style>
+<section class="scene" id="process">
+ <div class="sticky"><div class="pr-track" id="prTrack">
+  <div class="pr-head"><div class="mono" style="margin-bottom:22px">02 — Five steps, no shortcuts</div><h2>Ninety minutes<br>you will <span class="it">never</span><br>see us skip.</h2><p>The handi is built in layers and cooked sealed. Every step has a reason, and every step happens in the same order, every day.</p></div>
+ </div></div>
+</section>
+
+<!-- ================= 5. BIRYANI TEXT MASK ================= -->
+<style>
+#bigword{height:280vh}
+.bw-text{position:absolute;left:50%;top:50%;width:min(100vw,128vh);aspect-ratio:1/1;transform:translate(-50%,-50%);will-change:transform,opacity}
+#bwText .core img{-webkit-mask-image:radial-gradient(ellipse 58% 36% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 58% 36% at 50% 50%,#000 72%,transparent 100%)}
+#bwText .ring img{-webkit-mask-image:radial-gradient(ellipse 66% 50% at 50% 50%,transparent 52%,#000 78%,transparent 100%);mask-image:radial-gradient(ellipse 66% 50% at 50% 50%,transparent 52%,#000 78%,transparent 100%)}
+.bw-lab{position:absolute;left:6vw;top:12vh}
+.bw-lab2{position:absolute;right:6vw;bottom:10vh;text-align:right}
+.bw-fly{position:absolute;inset:0;pointer-events:none}
+</style>
+<section class="scene" id="bigword">
+ <div class="sticky">
+  <div class="bw-lab mono">03 — The dish that started it</div>
+  <div class="bw-text" id="bwText" role="img" aria-label="Biryani"></div>
+  <div class="bw-fly" id="bwFly"></div>
+  <div class="bw-lab2 mono">Hyderabadi kacchi · since 1998</div>
+ </div>
+</section>
+
+<!-- ================= 6. HANDI LIFT ================= -->
+<style>
+#handi{height:320vh}
+.hd-pot{position:absolute;left:50%;bottom:-8vh;width:min(100vh,100vw);transform:translateX(-50%);will-change:transform,opacity}
+.hd-pot svg{width:100%}
+.hd-lid{position:absolute;inset:0;will-change:transform,opacity}
+.hd-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hd-steam{position:absolute;left:50%;bottom:34vh;width:60vh;height:70vh;transform:translateX(-50%);pointer-events:none;opacity:0}
+.hd-steam i{position:absolute;bottom:0;left:50%;width:22vh;height:22vh;margin-left:-11vh;border-radius:50%;background:radial-gradient(circle,rgba(240,232,220,.55),rgba(240,232,220,0) 68%);filter:blur(10px);animation:steam 4.2s linear infinite;opacity:0}
+@keyframes steam{0%{transform:translate(0,0) scale(.5);opacity:0}20%{opacity:.9}100%{transform:translate(var(--dx),-60vh) scale(2.4);opacity:0}}
+.hd-cap{position:absolute;left:0;right:0;bottom:7vh;text-align:center;font-size:clamp(26px,3.4vw,54px);z-index:5;opacity:0;text-shadow:0 4px 30px #000}
+.hd-lab{position:absolute;left:6vw;top:12vh}
+</style>
+<section class="scene" id="handi">
+ <div class="sticky">
+  <div class="hd-lab mono">04 — The reveal</div>
+  <div class="hd-steam" id="hdSteam"></div>
+  <div class="hd-pot" id="hdPot"><div id="hdPotSvg"></div></div>
+  <canvas class="hd-canvas" id="hdCanvas"></canvas>
+  <div class="hd-cap" id="hdCap">Opened at the table. <span class="it">Never before.</span></div>
+ </div>
+</section>
+
+<!-- ================= 7. ELEVEN SPICES ================= -->
+<style>
+#spices{display:grid;grid-template-columns:1fr 1.05fr;gap:4vw;padding:0 6vw;border-top:1px solid var(--line)}
+.sp-left{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center}
+.sp-left h2{font-weight:400;font-size:clamp(40px,4.6vw,76px);line-height:.98;letter-spacing:-.015em}
+.sp-cluster{position:relative;height:42vh;margin-top:4vh}
+.sp-photo{position:absolute;left:50%;top:50%;height:150%;aspect-ratio:1/1;transform:translate(-50%,-50%)}
+.sp-smoke{position:absolute;inset:0;pointer-events:none}
+.sp-smoke path{fill:none;stroke:rgba(230,225,215,.18);stroke-width:2;filter:blur(1.5px);stroke-dasharray:60 400;animation:smoke 6s linear infinite}
+@keyframes smoke{to{stroke-dashoffset:-460}}
+.sp-list{list-style:none;padding:38vh 0 40vh}
+.sp-row{display:grid;grid-template-columns:28px 1fr 1fr;gap:14px;align-items:start;padding:2.6vh 0;border-bottom:1px solid var(--line);transition:background .4s}
+.sp-row .k{font-family:var(--mono);font-size:9px;color:var(--faint);padding-top:10px}
+.sp-row .nm{font-size:clamp(24px,2.3vw,36px);line-height:1;transition:color .4s}
+.sp-row .hi{display:block;font-family:var(--mono);font-size:9px;color:var(--dim);margin-top:6px;letter-spacing:.06em}
+.sp-row p{font-family:var(--mono);font-size:10px;line-height:1.7;color:var(--dim);padding-top:6px;opacity:.5;transition:opacity .4s}
+.sp-row.on .nm{color:var(--gold);font-style:italic}.sp-row.on p{opacity:1}.sp-row.on .k{color:var(--gold)}
+@media (max-width:760px){#spices{grid-template-columns:1fr}.sp-left{position:sticky;height:auto;top:0;padding:10vh 0 2vh;background:linear-gradient(var(--bg) 85%,transparent);z-index:2}.sp-cluster{height:26vh}.sp-list{padding:6vh 0 30vh}.sp-row{grid-template-columns:22px 1fr}.sp-row p{grid-column:2}}
+</style>
+<section id="spices">
+ <div class="sp-left"><div class="mono" style="margin-bottom:22px">05 — In the masala box</div><h2>Eleven spices.<br><span class="it">Toasted</span> every<br>morning.</h2><div class="sp-cluster" id="spCluster"><svg class="sp-smoke" viewBox="0 0 400 300" preserveAspectRatio="none"><path d="M120 240 C 100 180, 170 160, 140 100 S 170 30, 150 0"/><path d="M220 250 C 250 190, 190 150, 230 100 S 200 40, 240 0" style="animation-delay:-2s"/><path d="M300 240 C 280 190, 330 150, 300 90" style="animation-delay:-4s"/></svg></div></div>
+ <ol class="sp-list" id="spList"></ol>
+</section>
+
+<!-- ================= 8. WHOLE TABLE MENU ================= -->
+<style>
+#table{padding:18vh 6vw 14vh;position:relative}
+.tb-head{display:flex;justify-content:space-between;align-items:flex-end;gap:5vw;flex-wrap:wrap;margin-bottom:7vh}
+.tb-head h2{font-weight:400;font-size:clamp(46px,6vw,100px);line-height:.95;letter-spacing:-.02em}
+.tb-head p{font-family:var(--mono);font-size:10.5px;line-height:1.8;color:var(--dim);max-width:320px}
+.tb-rows{list-style:none;border-top:1px solid var(--line)}
+.tb-row{display:grid;grid-template-columns:30px minmax(0,1.3fr) minmax(0,1.4fr) 140px 80px;gap:18px;align-items:center;padding:2.1vh 0;border-bottom:1px solid var(--line);position:relative;cursor:pointer}
+.tb-row::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--gold);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.tb-row .k{font-family:var(--mono);font-size:9px;color:var(--faint)}
+.tb-row .nm{font-size:clamp(24px,2.5vw,40px);line-height:1.05;transition:color .35s,transform .45s}
+.tb-row .ds,.tb-row .tg{font-family:var(--mono);font-size:9.5px;color:var(--dim);line-height:1.6}
+.tb-row .pr{text-align:right;font-size:20px}
+.tb-row.on .nm{color:var(--gold);font-style:italic;transform:translateX(10px)}.tb-row.on::after{width:100%}
+.tb-float{position:fixed;left:0;top:0;width:260px;height:260px;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.tb-float.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.tb-float svg{width:100%;height:100%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.7))}
+.tb-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:13vh 0 5vh}
+.tb-tabs button{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);background:none;border:1px solid var(--line);padding:9px 16px;border-radius:99px;cursor:pointer;transition:all .3s}
+.tb-tabs button.on{background:var(--gold);color:#120c04;border-color:var(--gold)}
+.tb-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 5vw}
+.tb-grid div{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);font-size:21px;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .6s}
+.tb-grid div.in{opacity:1;transform:none}
+.tb-grid div i{flex:1;border-bottom:1px dotted var(--faint);transform:translateY(-4px)}
+.tb-grid div b{font-weight:400;font-family:var(--mono);font-size:12px;color:var(--gold)}
+@media (max-width:760px){.tb-row{grid-template-columns:22px 1fr 70px}.tb-row .ds,.tb-row .tg{display:none}.tb-grid{grid-template-columns:1fr}}
+</style>
+<section id="table">
+ <div class="tb-head"><div><div class="mono" style="margin-bottom:22px">06 — The menu</div><h2>Made for<br>the <span class="it">whole</span> table.</h2></div><p>Every plate is built to be shared. Order a handi for the middle, then pull in kebabs, bread and something cold for the side.</p></div>
+ <ul class="tb-rows" id="tbRows"></ul>
+ <div class="tb-tabs" id="tbTabs"></div>
+ <div class="tb-grid" id="tbGrid"></div>
+ <div class="tb-float" id="tbFloat"></div>
+</section>
+
+<!-- ================= 9. FIRE ================= -->
+<style>
+#fire{height:280vh}
+.fr-canvas{position:absolute;inset:0;width:100%;height:100%}
+.fr-top{position:absolute;left:6vw;right:6vw;top:13vh;display:flex;justify-content:space-between;align-items:flex-start;gap:4vw;will-change:transform}
+.fr-top h2{font-weight:400;font-size:clamp(46px,5.6vw,92px);line-height:.95;letter-spacing:-.02em}
+.fr-top p{font-family:var(--mono);font-size:10.5px;line-height:1.8;color:var(--dim);max-width:330px;margin-top:22px}
+.fr-num{font-family:var(--fat);font-weight:900;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(90px,14vw,240px);line-height:.85;background:linear-gradient(180deg,#ffe08a 10%,#ff9a2a 45%,#e2430f 75%,#8a1a04);background-size:100% 220%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flick 2.4s ease-in-out infinite alternate;filter:drop-shadow(0 0 40px rgba(255,110,20,.35))}
+.fr-num sup{font-size:.2em;vertical-align:top;margin-left:.08em;font-weight:500}
+@keyframes flick{0%{background-position:0 0}50%{background-position:0 40%}100%{background-position:0 15%}}
+.fr-cards{position:absolute;left:6vw;right:6vw;bottom:5vh;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6vw}
+.fr-card{height:44vh;border-radius:4px;background:radial-gradient(80% 70% at 50% 70%,#2a140a,#0c0807);position:relative;overflow:hidden;will-change:transform,opacity}
+.fr-card img{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.fr-card:hover img{transform:scale(1.06)}.fr-card::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(7,6,5,.92))}.fr-card .cap{z-index:2}
+.fr-card .cap{position:absolute;left:18px;bottom:16px;right:18px}
+.fr-card .cap b{display:block;font-weight:400;font-size:24px}
+.fr-card .cap span{font-family:var(--mono);font-size:9.5px;color:var(--dim)}
+@media (max-width:760px){.fr-top{flex-direction:column}.fr-cards{grid-template-columns:1fr 1fr 1fr;gap:8px}.fr-card{height:26vh}.fr-card .cap b{font-size:15px}.fr-card .cap span{display:none}}
+</style>
+<section class="scene" id="fire">
+ <div class="sticky">
+  <canvas class="fr-canvas" id="frCanvas"></canvas>
+  <div class="fr-top" id="frTop"><div><div class="mono" style="margin-bottom:22px">07 — From the tandoor</div><h2>Fire does<br>the <span class="it">talking.</span></h2><p>A clay oven fed with charcoal since four in the afternoon. Meat goes in on long iron skewers and comes out blistered, smoky and still juicy.</p></div><div class="fr-num"><span id="frNum">0</span><sup>°C</sup></div></div>
+  <div class="fr-cards" id="frCards"></div>
+ </div>
+</section>
+
+<!-- ================= 10. BUTTER GHEE PATIENCE ================= -->
+<style>
+#pour{height:330vh}
+.po-stream{position:absolute;top:0;border-radius:0 0 40px 40px;filter:drop-shadow(0 0 18px rgba(255,150,40,.35));height:0;will-change:height;overflow:hidden}
+.po-stream::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 60px,rgba(255,255,255,.07) 80px,rgba(255,255,255,0) 110px);animation:flow .7s linear infinite}
+@keyframes flow{to{background-position:0 110px}}
+.po-stream::after{content:"";position:absolute;top:0;bottom:0;left:28%;width:14%;background:linear-gradient(90deg,transparent,rgba(255,255,240,.55),transparent);filter:blur(1px)}
+.po-a{left:41%;width:4.6vw;background:linear-gradient(90deg,rgba(245,190,60,.25),rgba(255,214,110,.85) 40%,rgba(230,160,30,.6) 70%,rgba(245,190,60,.2))}
+.po-b{left:52%;width:6vw;background:linear-gradient(90deg,#8a2c06,#ff8a2a 38%,#e85d12 65%,#7a2204)}
+.po-splash{position:absolute;left:50%;bottom:-9vh;width:min(70vw,780px);transform:translateX(-50%) scale(0);transform-origin:50% 85%}
+.po-words{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;z-index:3}
+.po-w{display:block;line-height:.9;opacity:0;will-change:transform,opacity,filter}
+.po-w.f{font-family:var(--fat);font-weight:900;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(70px,11vw,190px);background:linear-gradient(180deg,#fffaf0 20%,#e9d8c0 70%,#a8927a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 30px rgba(0,0,0,.6))}
+.po-w.g{font-style:italic;color:var(--gold);font-size:clamp(60px,9vw,160px);line-height:.8}
+.po-side{position:absolute;width:min(22vw,260px);opacity:0;will-change:transform,opacity}
+.po-side img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.po-lab{position:absolute;left:6vw;top:12vh;z-index:4}
+</style>
+<section class="scene" id="pour">
+ <div class="sticky">
+  <div class="po-lab mono">08 — The finish</div>
+  <div class="po-stream po-a" id="poA"></div><div class="po-stream po-b" id="poB"></div>
+  <div class="po-splash" id="poSplash" style="display:none"></div>
+  <div class="po-side" id="poS1" style="left:5vw;top:34vh"></div>
+  <div class="po-side" id="poS2" style="right:5vw;top:24vh"></div>
+  <div class="po-side" id="poS3" style="right:12vw;bottom:4vh;width:min(10vw,120px)"></div>
+  <div class="po-words"><span class="po-w f">Butter.</span><span class="po-w g">Ghee.</span><span class="po-w f">Patience.</span></div>
+ </div>
+</section>
+
+<!-- ================= 11. QUOTE ================= -->
+<style>
+#quote{height:220vh}
+.qt{position:absolute;left:6vw;right:6vw;top:50%;transform:translateY(-50%)}
+.qt p{font-size:clamp(32px,4.6vw,74px);line-height:1.06;letter-spacing:-.015em;max-width:1300px}
+.qt p .w{display:inline-block;opacity:0;transform:translateY(.4em);filter:blur(8px);transition:opacity .5s,transform .6s,filter .5s}
+.qt p .w.on{opacity:1;transform:none;filter:none}
+.qt .by{margin-top:5vh;display:flex;gap:14px;align-items:center}.qt .by i{width:40px;height:1px;background:var(--gold)}
+</style>
+<section class="scene" id="quote">
+ <div class="sticky"><div class="qt"><div class="mono" style="margin-bottom:4vh">— House rule</div><p id="qtText"></p><div class="by mono"><i></i>Ustad Rafiq · head of the dum</div></div></div>
+</section>
+
+<!-- ================= 12. FOOTER ================= -->
+<style>
+#visit{min-height:100vh;padding:16vh 6vw 4vh;display:flex;flex-direction:column;justify-content:space-between;border-top:1px solid var(--line);background:radial-gradient(70% 50% at 70% 100%,rgba(232,105,44,.12),transparent)}
+.ft-h{font-weight:400;font-size:clamp(64px,10vw,180px);line-height:.9;letter-spacing:-.025em}
+.ft-h span{display:inline-block;opacity:0;transform:translateY(40px);transition:opacity .9s,transform 1s cubic-bezier(.2,.7,.2,1)}
+#visit.in .ft-h span{opacity:1;transform:none}#visit.in .ft-h span:nth-child(2){transition-delay:.12s}
+.ft-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin:9vh 0 7vh;border-top:1px solid var(--line);padding-top:3vh}
+.ft-stats b{display:block;font-weight:400;font-size:clamp(40px,4.4vw,72px);line-height:1}
+.ft-stats b small{font-family:var(--mono);font-size:11px;color:var(--gold);margin-left:4px}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.ft-btn{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#120c04;background:var(--gold);padding:16px 28px;border-radius:99px;text-decoration:none}
+@media (max-width:760px){.ft-stats{grid-template-columns:1fr 1fr;gap:5vh 4vw}}
+</style>
+<section id="visit">
+ <div><div class="mono" style="margin-bottom:4vh">09 — Visit</div><h2 class="ft-h"><span>Come lift</span><br><span>the <span class="it" style="opacity:1;transform:none">lid.</span></span></h2></div>
+ <div>
+  <div class="ft-stats" id="ftStats">
+   <div><b data-n="90">0<small>min</small></b><span class="mono">On dum, every handi</span></div>
+   <div><b data-n="11">0<small>spices</small></b><span class="mono">Toasted each morning</span></div>
+   <div><b data-n="480">0<small>°C</small></b><span class="mono">Inside the tandoor</span></div>
+   <div><b data-n="12">0<small>hrs</small></b><span class="mono">Marinade, minimum</span></div>
+  </div>
+  <div class="ft-bot"><span class="mono">Open daily 12:00 – 23:30 · 14 Dum Street (sample address)</span><a class="ft-btn" href="#menu">Book a table</a><span class="mono">© Baghdadi Beef Pulao</span></div>
+ </div>
+</section>
+
+<script>
+(()=>{
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const clamp=(v,a=0,b=1)=>v<a?a:v>b?b:v;
+const lerp=(a,b,t)=>a+(b-a)*t;
+const range=(v,a,b)=>clamp((v-a)/(b-a));
+const eOut=t=>1-Math.pow(1-t,3);
+const eIO=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function rng(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const mk=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e};
+const isMobile=()=>innerWidth<760;
+
+/* ---------- ingredient sprites (viewBox 0 0 100 100) ---------- */
+const S={
+ rice:()=>`<ellipse cx="50" cy="50" rx="13" ry="46" fill="url(#gRice)"/>`,
+ saffronRice:()=>`<ellipse cx="50" cy="50" rx="13" ry="46" fill="url(#gSaf)"/>`,
+ birista:()=>`<path d="M8 62C24 18 44 84 60 40S86 30 94 58" fill="none" stroke="#7a3a12" stroke-width="11" stroke-linecap="round"/><path d="M10 60C26 22 44 78 60 42S84 34 92 56" fill="none" stroke="#c47a35" stroke-width="4" stroke-linecap="round"/>`,
+ mint:()=>`<path d="M50 4C86 26 88 70 50 96C12 70 14 26 50 4Z" fill="url(#gLeaf)"/><path d="M50 10V92M50 34L32 22M50 34L68 22M50 54L28 42M50 54L72 42M50 72L32 62M50 72L68 62" stroke="#c8ec9c" stroke-width="2" opacity=".55" fill="none"/>`,
+ cardamom:()=>`<ellipse cx="50" cy="50" rx="22" ry="44" fill="url(#gCard)"/><path d="M50 8C38 35 38 65 50 92M50 8C62 35 62 65 50 92" stroke="#4b6020" stroke-width="2.5" fill="none" opacity=".6"/><path d="M50 6L50 -2" stroke="#6a7a30" stroke-width="4"/>`,
+ blackCard:()=>`<ellipse cx="50" cy="52" rx="26" ry="42" fill="url(#gBlackCard)"/><path d="M30 30C40 40 40 70 32 80M44 14C50 40 50 70 46 92M58 14C62 40 62 70 58 92M70 30C62 44 62 70 68 80" stroke="#1a0e06" stroke-width="3" fill="none" opacity=".7"/>`,
+ star:()=>{let s='';for(let k=0;k<8;k++)s+=`<g transform="rotate(${k*45} 50 50)"><path d="M50 50C43 36 43 16 50 4C57 16 57 36 50 50Z" fill="url(#gAnise)"/><ellipse cx="50" cy="24" rx="3.5" ry="6" fill="#d9a066"/></g>`;return s+`<circle cx="50" cy="50" r="6" fill="#4a220c"/>`},
+ chili:()=>`<path d="M12 88C18 60 46 34 80 20C86 18 90 22 86 28C60 44 36 66 22 92C18 96 12 94 12 88Z" fill="url(#gChili)"/><path d="M80 20C84 12 90 8 96 8" stroke="#3f7a22" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M24 80C36 60 54 44 74 30" stroke="#ffb7a6" stroke-width="3" opacity=".5" fill="none" stroke-linecap="round"/>`,
+ meat:()=>`<path d="M18 40C20 18 52 10 72 20C92 30 94 62 78 80C60 96 26 90 16 70C10 58 16 48 18 40Z" fill="url(#gMeat)"/><circle cx="40" cy="38" r="7" fill="#2a0c04" opacity=".55"/><circle cx="64" cy="62" r="9" fill="#2a0c04" opacity=".5"/><circle cx="34" cy="68" r="5" fill="#2a0c04" opacity=".45"/><path d="M30 28C42 20 58 20 68 26" stroke="#ffc08a" stroke-width="4" opacity=".45" fill="none" stroke-linecap="round"/>`,
+ clove:()=>`<path d="M50 32V94" stroke="#4a2410" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="24" r="15" fill="url(#gAnise)"/><path d="M36 30L50 42L64 30" fill="#5a2c12"/>`,
+ cashew:()=>`<path d="M30 20C10 40 16 80 50 86C74 90 90 74 82 62C76 54 64 62 54 64C40 66 38 44 46 30C50 20 40 12 30 20Z" fill="url(#gCashew)"/>`,
+ tomato:()=>{let s=`<circle cx="50" cy="50" r="44" fill="url(#gTomato)"/><circle cx="50" cy="50" r="30" fill="#ff8a70" opacity=".55"/>`;for(let k=0;k<6;k++)s+=`<ellipse cx="50" cy="30" rx="4" ry="7" fill="#ffe3a0" transform="rotate(${k*60} 50 50)"/>`;return s},
+ garlic:()=>`<path d="M50 6C70 30 80 60 64 88C56 96 44 96 36 88C20 60 30 30 50 6Z" fill="url(#gGarlic)"/><path d="M50 14C46 40 46 70 50 90" stroke="#d2c09e" stroke-width="2" fill="none"/>`,
+ coriander:()=>`<g fill="url(#gLeaf)"><path d="M50 50C30 46 14 30 24 16C34 6 48 18 50 50Z"/><path d="M50 50C70 46 86 30 76 16C66 6 52 18 50 50Z"/><path d="M50 50C36 64 34 86 50 92C66 86 64 64 50 50Z"/></g><path d="M50 50V99" stroke="#5a8f2e" stroke-width="3"/>`,
+ drop:c=>`<path d="M50 6C64 34 84 54 84 70C84 88 68 98 50 98S16 88 16 70C16 54 36 34 50 6Z" fill="${c||'#f08a24'}"/><ellipse cx="38" cy="66" rx="7" ry="11" fill="#fff" opacity=".35"/>`,
+ onion:()=>`<ellipse cx="50" cy="50" rx="40" ry="35" fill="none" stroke="url(#gOnion)" stroke-width="11"/><ellipse cx="50" cy="50" rx="40" ry="35" fill="none" stroke="#fff" stroke-width="2" opacity=".55"/>`,
+ lemon:()=>{let s=`<path d="M4 40A46 46 0 0 0 96 40Z" fill="#f2c010"/><path d="M11 42A39 39 0 0 0 89 42Z" fill="url(#gLemon)"/>`;for(let a=30;a<=150;a+=30){const r=a*Math.PI/180;s+=`<path d="M50 42L${50+Math.cos(r)*38} ${42+Math.sin(r)*38}" stroke="#fff9cf" stroke-width="2.5"/>`}return s},
+ pepper:()=>`<circle cx="50" cy="50" r="40" fill="#1c1410"/><circle cx="38" cy="38" r="12" fill="#5a4a40"/>`,
+ paneer:()=>`<rect x="12" y="12" width="76" height="76" rx="12" fill="url(#gPaneer)" stroke="#e8862a" stroke-width="5" stroke-opacity=".7"/><path d="M16 38L84 30M16 62L84 54" stroke="#6a2a0a" stroke-width="7" opacity=".65" stroke-linecap="round"/>`,
+ capsicum:()=>`<path d="M10 30C30 14 70 14 90 30L82 80C60 92 40 92 18 80Z" fill="url(#gCaps)"/><path d="M20 34C40 26 60 26 80 34" stroke="#d4f59a" stroke-width="3" opacity=".6" fill="none"/>`,
+ butter:()=>`<path d="M20 34L60 20L88 36L48 52Z" fill="#fff3b0"/><path d="M20 34L48 52V84L20 68Z" fill="#f4d35e"/><path d="M48 52L88 36V68L48 84Z" fill="#ddb236"/>`,
+ cream:()=>S.drop('#f8f1e3'),
+ flake:()=>`<ellipse cx="50" cy="50" rx="34" ry="22" fill="#f5ead2"/><ellipse cx="44" cy="44" rx="12" ry="7" fill="#fff" opacity=".6"/>`,
+ mango:()=>`<path d="M20 34L60 20L88 36L48 52Z" fill="#ffd36a"/><path d="M20 34L48 52V84L20 68Z" fill="#ffa21b"/><path d="M48 52L88 36V68L48 84Z" fill="#e2740a"/>`,
+ ice:()=>`<path d="M20 30L58 18L86 36L48 50Z" fill="rgba(255,255,255,.6)"/><path d="M20 30L48 50V86L20 70Z" fill="rgba(210,235,255,.35)"/><path d="M48 50L86 36V70L48 86Z" fill="rgba(170,210,240,.3)"/><path d="M20 30L58 18L86 36V70L48 86L20 70Z" fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2"/>`,
+ saffron:()=>`<path d="M20 90C30 60 40 40 70 10" stroke="#c8200f" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M70 10L78 3M70 10L81 12" stroke="#f05a1a" stroke-width="4" stroke-linecap="round"/>`,
+ cinnamon:()=>`<rect x="6" y="38" width="88" height="26" rx="12" fill="url(#gCinn)"/><path d="M12 45H88M14 56H86" stroke="#4a1e0a" stroke-width="2" opacity=".5"/><ellipse cx="88" cy="51" rx="6" ry="13" fill="#6a2e10"/><path d="M84 45C93 43 93 59 84 57" stroke="#d07a40" stroke-width="2.5" fill="none"/>`,
+ bay:()=>`<path d="M50 2C84 28 86 72 50 98C14 72 16 28 50 2Z" fill="url(#gBay)"/><path d="M50 8V94" stroke="#f0ead0" stroke-width="2" opacity=".6"/>`,
+ mace:()=>`<path d="M30 80C20 50 40 30 50 10C60 30 80 50 70 80C60 92 40 92 30 80Z" fill="none" stroke="#d24a1a" stroke-width="7" stroke-linejoin="round"/><path d="M50 14V84M36 40L50 60L64 40" stroke="#ef7a2a" stroke-width="4" fill="none"/>`,
+ petal:()=>`<path d="M50 6C80 20 92 60 50 94C8 60 20 20 50 6Z" fill="url(#gPetal)"/>`
+};
+const SIZE={rice:16,saffronRice:16,birista:36,mint:46,cardamom:32,blackCard:40,star:48,chili:64,meat:62,clove:26,cashew:36,tomato:44,garlic:28,coriander:38,drop:18,onion:56,lemon:54,pepper:11,paneer:48,capsicum:42,butter:42,cream:22,flake:14,mango:42,ice:46,saffron:30,cinnamon:62,bay:52,mace:40,petal:36};
+const sprite=(t,c)=>`<svg viewBox="0 0 100 100">${S[t](c)}</svg>`;
+const place=(t,x,y,s,r,c)=>`<g transform="translate(${x} ${y}) rotate(${r})"><svg x="${-s/2}" y="${-s/2}" width="${s}" height="${s}" viewBox="0 0 100 100">${S[t](c)}</svg></g>`;
+
+/* ---------- dish illustrations (viewBox 0 0 400 320) ---------- */
+function grains(n,cx,cy,rx,h,seed,pal){const R=rng(seed);let s='';for(let i=0;i<n;i++){const u=R()*2-1,v=Math.pow(R(),.8);const x=cx+u*rx,y=cy-v*h*Math.sqrt(1-u*u);const c=pal(R());s+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="2.6" ry="8.5" fill="${c}" transform="rotate(${(R()*180).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`}return s}
+const ricePal=r=>r<.58?'#fbf3df':r<.76?'#f7c955':r<.88?'#ec8f22':r<.95?'#fff':'#8a4316';
+const ART={
+ biryani:()=>`<svg viewBox="0 0 400 320"><ellipse cx="200" cy="296" rx="170" ry="20" fill="url(#gShadow)"/>
+  <path d="M60 172C64 252 120 292 200 292S336 252 340 172Z" fill="url(#gCopper)"/>
+  <path d="M84 200C120 250 280 250 316 200" stroke="#ffd8a8" stroke-width="3" opacity=".3" fill="none"/>
+  <path d="M72 172C80 90 320 90 328 172Z" fill="#c98a3a"/>
+  ${grains(380,200,172,128,108,11,ricePal)}
+  ${place('meat',150,140,54,20)}${place('meat',262,128,48,-30)}${place('mint',200,78,40,10)}${place('mint',236,92,30,60)}${place('birista',120,150,36,0)}${place('birista',280,150,34,40)}${place('star',176,110,26,10)}
+  <ellipse cx="200" cy="174" rx="144" ry="16" fill="none" stroke="url(#gCopperRim)" stroke-width="9"/></svg>`,
+ karahi:()=>`<svg viewBox="0 0 400 320"><ellipse cx="200" cy="292" rx="170" ry="18" fill="url(#gShadow)"/>
+  <path d="M60 150C24 138 20 190 58 186" stroke="url(#gSteel)" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M340 150C376 138 380 190 342 186" stroke="url(#gSteel)" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M56 150C66 236 130 274 200 274S334 236 344 150Z" fill="url(#gCopper)"/>
+  <ellipse cx="200" cy="150" rx="146" ry="34" fill="url(#gCopperRim)"/><ellipse cx="200" cy="152" rx="132" ry="27" fill="url(#gCurry)"/>
+  ${place('meat',150,150,40,10)}${place('meat',236,146,44,-20)}${place('meat',290,156,32,40)}
+  <path d="M100 152C130 134 165 168 200 146S262 166 300 148" stroke="#fff6e6" stroke-width="7" fill="none" stroke-linecap="round" opacity=".92"/>
+  ${place('coriander',180,140,22,0)}${place('coriander',262,156,18,50)}${place('butter',212,152,24,0)}</svg>`,
+ tandoori:()=>`<svg viewBox="0 0 400 320"><ellipse cx="200" cy="250" rx="180" ry="50" fill="url(#gPlate)"/><ellipse cx="200" cy="246" rx="180" ry="48" fill="none" stroke="#3a322c" stroke-width="2"/>
+  ${place('onion',110,250,60,0)}${place('onion',150,262,50,10)}${place('onion',280,262,56,0)}${place('lemon',320,232,48,-20)}
+  <path d="M300 150L352 104" stroke="#efe2c8" stroke-width="17" stroke-linecap="round"/><circle cx="352" cy="96" r="13" fill="#f4ead6"/><circle cx="364" cy="108" r="12" fill="#f4ead6"/>
+  <path d="M84 214C64 150 120 84 204 92C276 98 316 146 300 196C284 238 204 252 150 238C128 232 108 228 84 214Z" fill="url(#gTandoori)"/>
+  <g stroke="#2a0a02" stroke-width="9" stroke-linecap="round" opacity=".55"><path d="M120 160L170 132"/><path d="M140 196L210 150"/><path d="M190 214L260 168"/><path d="M230 120L270 104"/></g>
+  <g fill="#ff6a2a" opacity=".55"><circle cx="160" cy="180" r="4"/><circle cx="230" cy="200" r="3"/><circle cx="200" cy="130" r="3"/><circle cx="260" cy="150" r="4"/></g>
+  <path d="M120 130C150 104 200 98 240 104" stroke="#ffd0a0" stroke-width="6" opacity=".4" fill="none" stroke-linecap="round"/>${place('coriander',176,226,22,0)}</svg>`,
+ seekh:()=>{const keb=(y,x,s)=>{const R=rng(s);let t='';for(let i=0;i<40;i++)t+=`<circle cx="${x+10+R()*236}" cy="${y+4+R()*34}" r="${1.5+R()*3}" fill="${R()<.5?'#2a1004':'#c98a52'}" opacity=".6"/>`;return `<line x1="${x-40}" y1="${y+20}" x2="${x+300}" y2="${y+20}" stroke="#c9ccd0" stroke-width="4"/><rect x="${x}" y="${y}" width="256" height="42" rx="21" fill="url(#gKebab)"/>${t}<path d="M${x+20} ${y+10}H${x+236}" stroke="#e7a070" stroke-width="4" opacity=".35" stroke-linecap="round"/>`};
+  return `<svg viewBox="0 0 400 320"><path d="M30 236L330 186L382 252L80 304Z" fill="#1f1c1a"/><path d="M30 236L330 186" stroke="#4a4440" stroke-width="2"/>
+  <g transform="rotate(-11 200 180)">${keb(118,72,3)}${keb(176,92,7)}</g>
+  <path d="M250 262C230 248 262 230 286 240C312 236 318 262 296 268C282 276 262 274 250 262Z" fill="#8fc04a"/><path d="M262 252C272 246 286 248 294 254" stroke="#d6f0a8" stroke-width="3" fill="none" opacity=".6"/>
+  ${place('onion',330,240,46,0)}${place('onion',350,262,40,10)}${place('mint',110,262,30,40)}</svg>`},
+ tikka:()=>{const cubes=['paneer','capsicum','onion','tomato','paneer','capsicum','paneer'];let s='';cubes.forEach((c,i)=>{s+=place(c,92+i*36,150-i*8+(i%2)*6,c==='onion'?46:52,(i*17)%30-15)});
+  return `<svg viewBox="0 0 400 320"><ellipse cx="200" cy="246" rx="180" ry="50" fill="url(#gPlate)"/><line x1="40" y1="176" x2="380" y2="104" stroke="#c9ccd0" stroke-width="5"/>${s}
+  <path d="M160 174C180 196 170 226 190 240C204 250 214 230 206 214C200 200 212 186 220 178" fill="#f2a531" opacity=".9"/>${place('lemon',300,234,52,-10)}${place('mint',110,236,34,30)}${place('onion',250,252,40,0)}</svg>`},
+ dal:()=>`<svg viewBox="0 0 400 320"><ellipse cx="200" cy="300" rx="150" ry="16" fill="url(#gShadow)"/>
+  <path d="M88 144C64 222 116 296 200 298S336 222 312 144Z" fill="url(#gClay)"/><path d="M110 190C120 250 160 280 200 284" stroke="#8a7d72" stroke-width="5" opacity=".3" fill="none"/>
+  <ellipse cx="200" cy="140" rx="118" ry="26" fill="#1a1512"/><ellipse cx="200" cy="140" rx="104" ry="21" fill="url(#gDal)"/>
+  <path d="M200 140C230 140 232 122 206 124C178 126 172 152 208 154C252 156 266 128 232 116" stroke="#fff4e4" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+  ${place('butter',160,134,26,0)}${place('coriander',250,140,18,20)}${place('coriander',140,148,14,-30)}</svg>`,
+ naan:()=>{const R=rng(5);let sp='';for(let i=0;i<34;i++){const x=90+R()*230,y=110+R()*110;sp+=`<ellipse cx="${x}" cy="${y}" rx="${4+R()*11}" ry="${3+R()*7}" fill="${R()<.6?'#5a3416':'#fff6dc'}" opacity="${R()<.6?.45:.6}"/>`}for(let i=0;i<22;i++){const x=90+R()*230,y=110+R()*110;sp+=`<ellipse cx="${x}" cy="${y}" rx="3" ry="2" fill="${R()<.5?'#4c8f26':'#f7ecd4'}"/>`}
+  return `<svg viewBox="0 0 400 320"><ellipse cx="200" cy="270" rx="170" ry="26" fill="url(#gShadow)"/><path d="M58 202C38 140 120 70 232 76C332 82 372 150 342 210C312 262 122 272 58 202Z" fill="url(#gNaan)"/>${sp}<path d="M110 120C160 92 240 88 300 110" stroke="#fff" stroke-width="10" opacity=".14" fill="none" stroke-linecap="round"/></svg>`},
+ lassi:()=>`<svg viewBox="0 0 200 320"><ellipse cx="100" cy="304" rx="70" ry="10" fill="url(#gShadow)"/>
+  <path d="M38 36L162 36L150 292C149 300 51 300 50 292Z" fill="url(#gLassi)"/><path d="M38 36L162 36L150 292C149 300 51 300 50 292Z" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+  <ellipse cx="100" cy="40" rx="62" ry="10" fill="#fff3cf"/><path d="M58 60L66 270" stroke="#fff" stroke-width="7" opacity=".28" stroke-linecap="round"/>
+  ${place('mango',136,24,46,10)}${place('saffron',90,36,20,20)}${place('saffron',108,40,16,-30)}${place('mint',70,30,26,-40)}</svg>`,
+ handi:()=>`<svg viewBox="0 0 400 360"><ellipse cx="200" cy="340" rx="170" ry="18" fill="url(#gShadow)"/>
+  <path d="M70 150C40 230 90 330 200 332S360 230 330 150C320 128 290 118 270 116H130C110 118 80 128 70 150Z" fill="url(#gCopper)"/>
+  <path d="M122 120C126 96 274 96 278 120Z" fill="url(#gCopperDark)"/><ellipse cx="200" cy="102" rx="98" ry="16" fill="url(#gCopperRim)"/>
+  <path d="M78 190C140 214 260 214 322 190" stroke="#ffd29a" stroke-width="3" opacity=".35" fill="none"/><path d="M120 170C106 220 120 280 152 312" stroke="#ffe2bd" stroke-width="12" opacity=".22" fill="none" stroke-linecap="round"/></svg>`,
+ lid:()=>`<svg viewBox="0 0 400 360"><ellipse cx="200" cy="104" rx="104" ry="13" fill="none" stroke="#e8d3a8" stroke-width="11"/><path d="M98 102C108 50 292 50 302 102Z" fill="url(#gCopperDark)"/><ellipse cx="200" cy="100" rx="102" ry="10" fill="#6a2a0c"/><ellipse cx="200" cy="52" rx="16" ry="9" fill="url(#gCopperRim)"/><path d="M130 84C150 66 190 60 220 62" stroke="#ffd8a8" stroke-width="5" opacity=".4" fill="none" stroke-linecap="round"/></svg>`
+};
+function crown(color,seed){const R=rng(seed);let s='';const n=13;
+ for(let i=0;i<n;i++){const a=Math.PI*(i/(n-1)),bx=200-Math.cos(a)*118,by=232+Math.sin(a)*18,h=50+R()*120*(.5+Math.sin(a)*.6),tx=bx+(bx-200)*.35*(.6+R()*.6),ty=by-h,w=8+R()*9;
+  s+=`<path d="M${bx-w} ${by}C${bx-w*.4} ${by-h*.45} ${tx-3} ${ty+h*.3} ${tx} ${ty}C${tx+3} ${ty+h*.3} ${bx+w*.4} ${by-h*.45} ${bx+w} ${by}Z"/>`;
+  if(R()<.85)s+=`<circle cx="${tx+(R()-.5)*10}" cy="${ty-10-R()*26}" r="${3+R()*6}"/>`}
+ for(let i=0;i<16;i++)s+=`<circle cx="${200+(R()-.5)*380}" cy="${30+R()*180}" r="${1.5+R()*4.5}"/>`;
+ return `<svg viewBox="0 0 400 300"><g fill="${color}"><ellipse cx="200" cy="236" rx="128" ry="26"/>${s}</g><ellipse cx="170" cy="226" rx="54" ry="6" fill="#fff" opacity=".22"/></svg>`}
+
+/* ---------- data ---------- */
+const DISHES=[
+ {a:'Chicken Dum',b:'Biryani',w:'Biryani',p:'$21.90',art:'biryani',c:'#f2a33a',d:'Aged basmati, bone-in chicken and saffron, sealed in a copper handi for ninety minutes.',parts:{rice:12,saffronRice:10,birista:6,mint:5,cardamom:3,star:3,chili:2,meat:3,clove:3}},
+ {a:'Butter',b:'Chicken',w:'Makhani',p:'$22.90',art:'karahi',c:'#f08a24',d:'Tandoor-charred chicken folded into tomato, butter and cashew gravy with kasuri methi.',parts:{meat:5,chili:4,cashew:5,tomato:3,garlic:3,coriander:4,drop:10,butter:2}},
+ {a:'Tandoori',b:'Chicken',w:'Tandoori',p:'$16.90',art:'tandoori',c:'#e0451c',d:'Half bird in a 24-hour Kashmiri chilli marinade, blistered in a 480° clay oven.',parts:{onion:6,lemon:4,chili:3,coriander:4,drop:8,pepper:8}},
+ {a:'Lamb Seekh',b:'Kebab',w:'Seekh',p:'$18.90',art:'seekh',c:'#8fbf4a',d:'Hand-minced lamb, green chilli and ginger, pressed onto iron skewers, mint chutney.',parts:{onion:5,coriander:6,mint:4,chili:3,garlic:3,drop:10,pepper:8}},
+ {a:'Paneer',b:'Tikka',w:'Tikka',p:'$17.90',art:'tikka',c:'#f2a531',d:'Malai paneer, peppers and onion petals in hung-curd marinade, charred to order.',parts:{paneer:6,capsicum:5,onion:4,tomato:3,lemon:2,mint:3,drop:8}},
+ {a:'Dal',b:'Makhani',w:'Dal',p:'$17.90',art:'dal',c:'#6e3312',d:'Black lentils simmered overnight on the tandoor embers, finished with cream and butter.',parts:{butter:4,cream:7,garlic:4,chili:3,coriander:4,tomato:2,pepper:8}},
+ {a:'Garlic Butter',b:'Naan',w:'Naan',p:'$5.50',art:'naan',c:'#f6cf6a',d:'Slapped onto the tandoor wall, brushed with garlic butter and fresh coriander.',parts:{garlic:8,coriander:6,butter:4,flake:16}},
+ {a:'Mango',b:'Lassi',w:'Lassi',p:'$7.50',art:'lassi',c:'#ffb627',d:'Alphonso mango, thick yoghurt and a pinch of green cardamom, poured over ice.',parts:{mango:8,ice:5,cardamom:4,saffron:5,drop:10,mint:2}}
+];
+const N=DISHES.length;
+const IMG={biryani:'img/biryani.jpg',karahi:'img/makhani.jpg',tandoori:'img/tandoori.jpg',seekh:'img/seekh.jpg',tikka:'img/tikka.jpg',dal:'img/dal.jpg',naan:'img/naan.jpg',lassi:'img/lassi.jpg',word:'img/word.jpg',handi:'img/handi.jpg',spices:'img/spices.jpg'};
+const photo=(k,cls,pos)=>`<img class="${cls||''}" src="${IMG[k]}" alt="" style="width:100%;height:100%;object-fit:cover;display:block;${pos?'object-position:'+pos:''}">`;
+
+/* ---------- scene engine ---------- */
+const scenes=[];let vh=innerHeight,T=0;
+function scene(el,render,mode){scenes.push({el,render,mode:mode||'sticky',s:0,top:0,h:0})}
+function measure(){vh=innerHeight;scenes.forEach(sc=>{const r=sc.el.getBoundingClientRect();sc.top=r.top+scrollY;sc.h=sc.el.offsetHeight})}
+
+/* ================= 1. MENU ================= */
+const stage=$('#mStage'),info=$('#mInfo'),nav=$('#mNav'),words=$('#mWords');
+const dishEls=DISHES.map((d,i)=>{
+ const it=mk('div','m-item',`<div class="m-num">${String(i+1).padStart(2,'0')}<small>/ 08</small></div><div class="m-sub mono">${i<6?'From the dum kitchen':i<7?'From the clay oven':'To drink'}</div><div class="m-name">${d.a}<em class="it" style="color:var(--orange)">${d.b}</em></div><div class="m-desc">${d.d}</div><div class="m-price">${d.p}<a href="#table">Add to order →</a></div>`);info.appendChild(it);
+ const li=mk('li','',`<i></i>${d.a} ${d.b}`);li.onclick=()=>{const sc=scenes[0];scrollTo({top:sc.top+(sc.h-vh)*((i+.35)/N),behavior:'smooth'})};nav.appendChild(li);
+ const layer=mk('div','dish');
+ const art=mk('div','art photo',`<div class="ph ring"><img src="${IMG[d.art]}" alt=""></div><div class="ph core"><img src="${IMG[d.art]}" alt="${d.a} ${d.b}"></div>`);
+ layer.append(art);stage.appendChild(layer);
+ const ring=art.querySelector('.ring'),core=art.querySelector('.core'),pts=[];
+ const wd=mk('div','m-word');[...d.w].forEach(ch=>wd.appendChild(mk('span','',ch)));words.appendChild(wd);
+ return {it,li,layer,art,ring,core,pts,letters:[...wd.children]};
+});
+let curIdx=-1,intro=0;
+function renderMenu(p){
+ const W=stage.clientWidth,H=stage.clientHeight,k=Math.max(.55,W/900);
+ const g=p*N;const idx=clamp(Math.floor(g+.08),0,N-1);
+ if(idx!==curIdx){dishEls.forEach((e,i)=>{e.it.classList.toggle('on',i===idx);e.li.classList.toggle('on',i===idx)});$('#mCount').textContent=String(idx+1).padStart(2,'0')+' / 08';curIdx=idx}
+ $('#mBar').style.width=(p*100)+'%';
+ dishEls.forEach((e,i)=>{
+  const u=g-i;
+  if(u<-.25||u>1.2){if(e.vis){e.layer.style.opacity=0;e.letters.forEach(l=>l.style.opacity=0);e.vis=false}return}
+  e.vis=true;
+  let a=i===0?intro:eOut(range(u,-.2,.12));
+  const b=eIO(range(u,.12,.62));
+  const l=i===N-1?0:eIO(range(u,.8,1.05));
+  e.layer.style.opacity=1;
+  const as=.8+.2*a-.06*l;
+  e.art.style.opacity=(a*(1-l)).toFixed(3);
+  e.art.style.transform=`translate(-50%,calc(-50% + ${((1-a)*70-l*50).toFixed(1)}px)) scale(${as.toFixed(3)})`;
+  const bl=(1-a)*16+l*18;e.art.style.filter=bl>.3?`blur(${bl.toFixed(1)}px)`:'none';
+  // core: dish settles and punches in; ring: ingredients burst out from the dish
+  const drift=Math.sin(T*.8+i)*.006;
+  e.core.style.transform=`scale(${(.9+.1*a+.06*b+drift).toFixed(4)}) rotate(${(b*1.5-l*3).toFixed(2)}deg)`;
+  const rs=.5+.55*b+l*.5;
+  e.ring.style.opacity=(clamp(b*1.6)*(1-l*.6)).toFixed(3);
+  e.ring.style.transform=`scale(${(rs+drift*2).toFixed(4)}) rotate(${((1-b)*-14+l*8).toFixed(2)}deg)`;
+  const rb=(1-b)*10+l*8;e.ring.style.filter=rb>.3?`blur(${rb.toFixed(1)}px)`:'none';
+  e.pts.forEach(q=>{
+   const bi=eOut(clamp((b-q.dl)/(1-q.dl)));
+   const spread=1+l*.7;
+   const x=q.tx*W*.56*bi*spread+Math.sin(T*.7+q.ph)*7*bi;
+   const y=q.ty*H*.62*bi*spread+Math.cos(T*.6+q.ph)*7*bi-(1-bi)*10;
+   const op=clamp(bi*2.5)*(1-l);
+   q.n.style.opacity=op.toFixed(3);
+   if(op>0){const s=q.sz*k;q.n.style.width=q.n.style.height=s+'px';q.n.style.transform=`translate3d(${(x-s/2).toFixed(1)}px,${(y-s/2).toFixed(1)}px,0) rotate(${(q.r0+q.spin*bi+T*4*bi).toFixed(1)}deg) scale(${(.3+.7*bi).toFixed(3)})`;if(q.blur)q.n.style.filter='blur(2px)'}
+  });
+  const L=e.letters.length;
+  e.letters.forEach((s,j)=>{
+   const st=j/(L+2)*.45;
+   const inn=i===0?eOut(clamp((intro-st)/(1-.45))):eOut(range(u,-.18+st*.5,.14+st*.5));
+   const out=i===N-1?0:eIO(range(u,.82+st*.35,1.02+st*.35));
+   const y=(1-inn)*85+out*60;const bl2=(1-inn)*10+out*12;
+   s.style.opacity=(inn*(1-out)).toFixed(3);
+   s.style.transform=`translateY(${y.toFixed(1)}%) rotate(${((1-inn)*6-out*4).toFixed(1)}deg)`;
+   s.style.filter=bl2>.3?`blur(${bl2.toFixed(1)}px)`:'none';
+  });
+ });
+}
+scene($('#menu'),renderMenu);
+
+/* ================= 2. MARQUEE ================= */
+const mqA=[['Dum Pukht',''],['Saffron','g it'],['Sealed',''],['Whole spices','o'],['Kacchi',''],['Copper handi','d']];
+const mqB=[['Ghee','g'],['Kewra','d'],['Mirchi ka Salan','g'],['Burani Raita','d'],['Rose water','g'],['Birista','d']];
+const mq=(arr)=>{const one=arr.map(([t,c])=>`<span class="${c}">${t}</span><b>✦</b>`).join('');return one+one+one+one};
+$('#mq1').innerHTML=mq(mqA);$('#mq2').innerHTML=mq(mqB);
+
+/* ================= 3. STORY ================= */
+const story="Every handi starts the night before. Meat rests in [meat] yoghurt and red chilli, basmati is washed until the water runs clear, and [spice] eleven whole spices are toasted until the kitchen smells like a wedding. Then we layer it, seal the lid with dough, and leave it *alone* on low fire. [handi] That is *dum* — the oldest trick in Hyderabad, and the only one we use.";
+const pillArt={meat:photo('tandoori','','50% 45%'),spice:photo('spices','','50% 40%'),handi:photo('handi','','50% 70%')};
+const pillArtOld={meat:`<svg viewBox="0 0 100 48" preserveAspectRatio="xMidYMid slice"><rect width="100" height="48" fill="#2a1208"/>${place('meat',30,24,44,10)}${place('meat',66,28,40,-20)}${place('chili',84,14,30,40)}</svg>`,
+ spice:`<svg viewBox="0 0 100 48" preserveAspectRatio="xMidYMid slice"><rect width="100" height="48" fill="#1a110a"/>${place('star',24,24,34,0)}${place('cardamom',50,22,26,40)}${place('cinnamon',74,26,40,-15)}${place('clove',88,14,18,30)}</svg>`,
+ handi:`<svg viewBox="0 0 100 48" preserveAspectRatio="xMidYMid slice"><rect width="100" height="48" fill="#1a0e08"/><g transform="translate(26 0) scale(.13)">${ART.handi().replace(/^<svg[^>]*>|<\/svg>$/g,'')}</g></svg>`};
+const stEl=$('#stText');
+story.split(' ').forEach(w=>{
+ if(w.startsWith('[')){const p=mk('span','pill w',pillArt[w.slice(1,-1)]);stEl.append(p,' ');return}
+ const m=w.match(/^\*(.+)\*(.*)$/);const s=mk('span','w'+(m?' it':''),m?m[1]+m[2]:w);stEl.append(s,' ');
+});
+const stWords=[...stEl.querySelectorAll('.w')];
+scene($('#story'),p=>{const n=Math.floor(range(p,.05,.85)*(stWords.length+1));stWords.forEach((w,i)=>w.classList.toggle('on',i<n))});
+
+/* ================= 4. PROCESS ================= */
+function collage(types,count,seed,bg){const R=rng(seed);let s=`<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="cg${seed}" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="${bg}"/><stop offset="1" stop-color="#070605"/></radialGradient></defs><rect width="300" height="400" fill="url(#cg${seed})"/>`;
+ for(let i=0;i<count;i++){const t=types[Math.floor(R()*types.length)];s+=place(t,R()*300,R()*400,SIZE[t]*(1+R()*1.1),R()*360)}return s+'</svg>'}
+const steps=[
+ ['Marinate','Overnight in yoghurt, Kashmiri chilli, ginger, garlic and a squeeze of lime.',collage(['meat','meat','onion','chili','garlic','lemon','coriander'],26,21,'#3a1608')],
+ ['Parboil','Basmati boiled to seventy percent with whole spices, salt and rose water.',collage(['rice','rice','saffronRice','mint','petal','coriander','chili'],70,22,'#14200c')],
+ ['Layer','Meat, rice, fried onion, mint and saffron milk, in that order, every time.',collage(['birista','saffron','mint','star','cardamom','cinnamon','blackCard','clove','cashew'],40,23,'#2a1a0a')],
+ ['Seal','The lid goes on and the rim is sealed with atta dough. Then nobody peeks.',`<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"><rect width="300" height="400" fill="#120a06"/><circle cx="150" cy="250" r="160" fill="#3a1606" opacity=".6"/><g transform="translate(10 120) scale(.7)">${ART.handi().replace(/^<svg[^>]*>|<\/svg>$/g,'')}${ART.lid().replace(/^<svg[^>]*>|<\/svg>$/g,'')}</g></svg>`],
+ ['Lift','Ninety minutes later the seal is broken at your table, and the steam does the rest.',collage(['rice','rice','saffronRice','saffronRice','birista','mint','meat'],80,25,'#2a1c10')]
+];
+const track=$('#prTrack');const prIns=[];
+const stepImg=[photo('tandoori','','50% 50%'),photo('word','','35% 45%'),photo('spices','','50% 55%'),photo('handi','','50% 60%'),photo('biryani','','50% 40%')];
+steps.forEach((s,i)=>s[2]=stepImg[i]);
+steps.forEach(([t,d,svg],i)=>{const c=mk('div','pr-card',`<div class="pr-img"><div class="in">${svg}</div></div><div class="pr-cap"><span class="n">0${i+1}</span><span class="t">${t}</span><span class="ln"></span></div><p>${d}</p>`);track.appendChild(c);prIns.push(c.querySelector('.in'))});
+track.appendChild(mk('div','pr-end'));
+scene($('#process'),p=>{const max=track.scrollWidth-innerWidth;const q=eIO(range(p,.04,.96));track.style.transform=`translate3d(${(-q*max).toFixed(1)}px,0,0)`;prIns.forEach((n,i)=>{const r=n.parentNode.getBoundingClientRect();const c=(r.left+r.width/2)/innerWidth-.5;n.style.transform=`translate3d(${(c*-50).toFixed(1)}px,0,0) scale(1.05)`})});
+
+/* ================= 5. BIRYANI WORD ================= */
+const bwText=$('#bwText');
+bwText.innerHTML=`<div class="ph ring"><img src="${IMG.word}" alt=""></div><div class="ph core"><img src="${IMG.word}" alt="Biryani spelled in rice"></div>`;
+const bwRing=bwText.querySelector('.ring'),bwCore=bwText.querySelector('.core');
+scene($('#bigword'),p=>{
+ const inP=eOut(range(p,.02,.4)),outP=range(p,.58,.97);
+ const r=inP*140;
+ const m=`radial-gradient(ellipse ${r}% ${r*.75}% at 50% 50%,#000 55%,transparent 100%)`;bwText.style.webkitMaskImage=bwText.style.maskImage=m;
+ bwText.style.transform=`translate(-50%,-50%) scale(${(1.18-.18*inP+outP*.14).toFixed(3)})`;
+ bwText.style.opacity=(1-eIO(outP)).toFixed(3);
+ bwCore.style.filter=outP>.01?`blur(${(outP*14).toFixed(1)}px)`:'none';
+ bwCore.style.transform=`scale(${(1+Math.sin(T*.6)*.006).toFixed(4)})`;
+ bwRing.style.transform=`scale(${(.82+.18*inP+outP*.7).toFixed(3)}) rotate(${((1-inP)*-8+outP*8).toFixed(2)}deg)`;
+ const rb=(1-inP)*8+outP*6;bwRing.style.filter=rb>.3?`blur(${rb.toFixed(1)}px)`:'none';
+});
+
+/* ================= 6. HANDI ================= */
+const hdImg=mk('img');hdImg.src=IMG.biryani;hdImg.alt='Biryani handi with the lid lifting';hdImg.style.cssText='width:100%;display:block;will-change:transform';$('#hdPotSvg').appendChild(hdImg);
+const steam=$('#hdSteam');for(let i=0;i<9;i++){const b=mk('i');b.style.animationDelay=(-i*.47)+'s';b.style.setProperty('--dx',((i%3-1)*8)+'vh');steam.appendChild(b)}
+const hc=$('#hdCanvas'),hx=hc.getContext('2d');const grainsP=[];{const R=rng(3);for(let i=0;i<220;i++)grainsP.push({vx:(R()-.5)*1.3,vy:-(.9+R()*1.1),r:R()*6,sp:(R()-.5)*14,c:ricePal(R()),dl:R()*.25,s:.6+R()*.5})}
+scene($('#handi'),p=>{
+ const W=innerWidth,H=innerHeight,dpr=Math.min(2,devicePixelRatio||1);
+ if(hc.width!==Math.round(W*dpr)){hc.width=W*dpr;hc.height=H*dpr}
+ const enter=eOut(range(p,0,.18));const pot=$('#hdPot');
+ pot.style.opacity=enter;pot.style.transform=`translateX(-50%) translateY(${((1-enter)*30+range(p,.82,1)*8).toFixed(1)}vh)`;
+ steam.style.opacity=(range(p,.1,.4)*(1-range(p,.6,.9)*.7)).toFixed(3);
+ const lift=eIO(range(p,.3,.64));
+ const cut=lerp(63,-6,lift);
+ const m=`linear-gradient(180deg,transparent ${(cut-12).toFixed(1)}%,#000 ${(cut+3).toFixed(1)}%),radial-gradient(circle at 50% 54%,#000 48%,transparent 71%)`;
+ hdImg.style.webkitMaskImage=hdImg.style.maskImage=m;hdImg.style.webkitMaskComposite='source-in';hdImg.style.maskComposite='intersect';
+ hdImg.style.transform=`scale(${(1+lift*.06).toFixed(3)})`;
+ const shake=p>.2&&p<.32?Math.sin(T*40)*1.5:0;pot.style.marginLeft=shake+'px';
+ const cap=$('#hdCap');const cp=range(p,.58,.72);cap.style.opacity=cp;cap.style.transform=`translateY(${(1-cp)*20}px)`;
+ const pr=pot.getBoundingClientRect();const mx=pr.left+pr.width*.5,my=pr.top+pr.height*.66;
+ hx.setTransform(dpr,0,0,dpr,0,0);hx.clearRect(0,0,W,H);
+ const bp=range(p,.34,.86);
+ if(bp>0){grainsP.forEach(g=>{const t=clamp((bp-g.dl)/(1-g.dl))*1.25;if(t<=0)return;const sc=H*.75;
+  const x=mx+g.vx*t*sc*.7,y=my+(g.vy*t+.95*t*t)*sc;const a=(1-range(t,.8,1.25))*.9;if(a<=0||y>H+20)return;
+  hx.save();hx.globalAlpha=a;hx.translate(x,y);hx.rotate(g.r+g.sp*t);hx.fillStyle=g.c;hx.beginPath();hx.ellipse(0,0,2.4*g.s*(H/800+.3),8*g.s*(H/800+.3),0,0,7);hx.fill();hx.restore()})}
+});
+
+/* ================= 7. SPICES ================= */
+const SPICES=[['Saffron','केसर','Kashmiri mongra threads, bloomed in warm milk.'],['Green Cardamom','छोटी इलायची','Cracked, never ground, for the perfume.'],['Black Cardamom','बड़ी इलायची','Smoky depth for the meat layer.'],['Clove','लौंग','Two per handi. Not three.'],['Cinnamon','दालचीनी','True bark, toasted dry in an iron pan.'],['Star Anise','चक्र फूल','A single star in the hot ghee.'],['Bay Leaf','तेज पत्ता','Torn, so it gives up everything.'],['Mace','जावित्री','The quiet secret of every Hyderabadi kitchen.'],['Shahi Jeera','शाही जीरा','Black caraway, sweeter than cumin.'],['Black Pepper','काली मिर्च','Tellicherry, cracked to order.'],['Kewra','केवड़ा','Three drops of screwpine water, right at the end.']];
+const spList=$('#spList');const spRows=SPICES.map(([n,h,d],i)=>{const r=mk('li','sp-row',`<span class="k">${String(i+1).padStart(2,'0')}</span><div><span class="nm">${n}</span><span class="hi">${h}</span></div><p>${d}</p>`);spList.appendChild(r);r.addEventListener('mouseenter',()=>scramble(r.querySelector('.nm'),n));return r});
+const POOL='अआइईउऊएओकखगघचछजझटठडतथदधनपफबभमयरलवशसह#*+'.split('');
+function scramble(el,final){if(el._s)cancelAnimationFrame(el._s);const t0=performance.now(),dur=650;const step=now=>{const q=(now-t0)/dur;let o='';for(let i=0;i<final.length;i++){o+=final[i]===' '?' ':(i<q*final.length?final[i]:POOL[(Math.random()*POOL.length)|0])}el.textContent=o;if(q<1)el._s=requestAnimationFrame(step);else{el.textContent=final;el._s=0}};el._s=requestAnimationFrame(step)}
+const clu=$('#spCluster');clu.insertAdjacentHTML('afterbegin',`<div class="sp-photo"><div class="ph ring"><img src="${IMG.spices}" alt=""></div><div class="ph core"><img src="${IMG.spices}" alt="Whole spices"></div></div>`);const spR=clu.querySelector('.ring'),spC=clu.querySelector('.core');
+let spActive=-1;
+scene($('#spices'),p=>{
+ const sw=Math.sin(p*Math.PI);spC.style.transform=`rotate(${(p*24-12).toFixed(2)}deg) scale(${(.95+sw*.06).toFixed(3)})`;spR.style.transform=`rotate(${(-p*40+20).toFixed(2)}deg) scale(${(.9+sw*.28).toFixed(3)})`;
+ let best=-1,bd=1e9;spRows.forEach((r,i)=>{const b=r.getBoundingClientRect();const d=Math.abs(b.top+b.height/2-vh*.55);if(d<bd){bd=d;best=i}});
+ if(best!==spActive){spRows.forEach((r,i)=>r.classList.toggle('on',i===best));if(best>=0)scramble(spRows[best].querySelector('.nm'),SPICES[best][0]);spActive=best}
+},'flow');
+
+/* ================= 8. TABLE ================= */
+const TAB_ROWS=[['Chicken Dum Biryani','Saffron basmati, bone-in chicken, mint, fried onion','Signature','$21.90','biryani'],['Butter Chicken','Charred chicken, tomato, butter, cashew','Mild','$22.90','karahi'],['Tandoori Chicken','Half bird, 24-hour marinade, clay oven','Tandoor','$16.90','tandoori'],['Lamb Seekh Kebab','Hand-minced lamb, green chilli, mint chutney','Tandoor','$18.90','seekh'],['Paneer Tikka','Malai paneer, peppers, onion petals','Vegetarian','$17.90','tikka'],['Dal Makhani','Black lentils, simmered overnight, cream','Vegetarian','$17.90','dal'],['Garlic Butter Naan','Clay-oven bread, garlic, coriander','Bread','$5.50','naan'],['Mango Lassi','Alphonso mango, yoghurt, cardamom','Drink','$7.50','lassi']];
+const tbRows=$('#tbRows'),tbFloat=$('#tbFloat');const artCache={};
+TAB_ROWS.forEach(([n,d,t,p,a],i)=>{const r=mk('li','tb-row',`<span class="k">${String(i+1).padStart(2,'0')}</span><span class="nm">${n}</span><span class="ds">${d}</span><span class="tg">${t}</span><span class="pr">${p}</span>`);tbRows.appendChild(r);
+ const on=()=>{tbRows.querySelectorAll('.tb-row').forEach(x=>x.classList.remove('on'));r.classList.add('on');tbFloat.innerHTML=artCache[a]||(artCache[a]=`<img class="feather" src="${IMG[a]}" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`);tbFloat.classList.add('on');cur.classList.add('big')};
+ r.addEventListener('mouseenter',on);r.addEventListener('click',on);r.addEventListener('mouseleave',()=>{r.classList.remove('on');tbFloat.classList.remove('on');cur.classList.remove('big')})});
+const TABS={Biryani:[['Chicken Dum Biryani','21.90'],['Lamb Dum Biryani','25.90'],['Goat Dum Biryani','26.50'],['Chicken 65 Biryani','22.50'],['Egg Dum Biryani','15.50'],['Prawn Dum Biryani','27.90'],['Vegetable Dum Biryani','16.90'],['Family Handi, serves 4','79.00']],
+ Curries:[['Butter Chicken','22.90'],['Lamb Rogan Josh','24.50'],['Chicken Korma','21.50'],['Palak Paneer','18.50'],['Dal Makhani','17.90'],['Mirchi ka Salan','12.50'],['Kadai Chicken','21.90'],['Chana Masala','15.90']],
+ Tandoor:[['Tandoori Chicken','16.90'],['Lamb Seekh Kebab','18.90'],['Paneer Tikka','17.90'],['Chicken Malai Tikka','18.50'],['Tandoori Prawns','26.00'],['Fish Amritsari','19.50'],['Lamb Chops','29.00'],['Mixed Grill','34.00']],
+ Breads:[['Garlic Butter Naan','5.50'],['Butter Naan','4.50'],['Laccha Paratha','5.50'],['Tandoori Roti','3.50'],['Cheese Naan','6.50'],['Kulcha','5.50'],['Sheermal','6.00'],['Bread Basket','14.00']],
+ Drinks:[['Mango Lassi','7.50'],['Salted Lassi','6.00'],['Rose Sharbat','6.50'],['Masala Chai','4.50'],['Nimbu Soda','5.00'],['Kesar Badam Milk','7.00'],['Jaljeera','5.00'],['Filter Coffee','4.50']]};
+const tbTabs=$('#tbTabs'),tbGrid=$('#tbGrid');
+function showTab(name){tbTabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.textContent===name));tbGrid.innerHTML='';TABS[name].forEach(([n,p],i)=>{const d=mk('div','',`${n}<i></i><b>$${p}</b>`);tbGrid.appendChild(d);setTimeout(()=>d.classList.add('in'),40+i*55)})}
+Object.keys(TABS).forEach(k=>{const b=mk('button','',k);b.onclick=()=>showTab(k);tbTabs.appendChild(b)});showTab('Biryani');
+
+/* ================= 9. FIRE ================= */
+const fc=$('#frCanvas'),fx=fc.getContext('2d');const embers=[];{const R=rng(8);for(let i=0;i<140;i++)embers.push({x:R(),y:R(),v:.04+R()*.12,s:.6+R()*2.4,ph:R()*6,w:R()})}
+const frCards=$('#frCards');[['tandoori','Tandoori Chicken','Kashmiri chilli, mustard oil, lemon'],['seekh','Seekh Kebab','Hand-minced lamb, green chilli'],['tikka','Paneer Tikka','Malai paneer, peppers, onion']].forEach(([a,n,d])=>frCards.appendChild(mk('div','fr-card',`${photo(a)}<div class="cap"><b>${n}</b><span>${d}</span></div>`)));
+let lastT=0;
+scene($('#fire'),p=>{
+ const W=innerWidth,H=innerHeight,dpr=Math.min(2,devicePixelRatio||1);if(fc.width!==Math.round(W*dpr)){fc.width=W*dpr;fc.height=H*dpr}
+ fx.setTransform(dpr,0,0,dpr,0,0);fx.clearRect(0,0,W,H);
+ const heat=.35+range(p,0,.4)*.65;
+ const gl=fx.createRadialGradient(W*.72,H*1.05,0,W*.72,H*1.05,H*.9);gl.addColorStop(0,`rgba(255,90,20,${.28*heat})`);gl.addColorStop(1,'rgba(255,90,20,0)');fx.fillStyle=gl;fx.fillRect(0,0,W,H);
+ embers.forEach(e=>{const y=((e.y-T*e.v)%1+1)%1;const x=e.x+Math.sin(T*1.3+e.ph)*.012;const a=(Math.sin(T*6+e.ph)*.3+.7)*heat*(y<.15?y/.15:1);fx.fillStyle=e.w<.5?`rgba(255,170,60,${a})`:`rgba(255,110,30,${a})`;fx.beginPath();fx.arc(x*W,y*H,e.s,0,7);fx.fill()});
+ $('#frNum').textContent=Math.round(eOut(range(p,.02,.38))*480);
+ $('#frTop').style.transform=`translateY(${(-range(p,.45,1)*14).toFixed(1)}vh)`;
+ [...frCards.children].forEach((c,i)=>{const q=eOut(range(p,.38+i*.08,.72+i*.08));c.style.opacity=q;c.style.transform=`translateY(${((1-q)*70).toFixed(1)}vh)`});
+});
+
+/* ================= 10. POUR ================= */
+$('#poS1').innerHTML=`<img class="feather" src="${IMG.karahi}" alt="">`;$('#poS2').innerHTML=`<img class="feather" src="${IMG.dal}" alt="">`;$('#poS3').innerHTML=`<img class="feather" src="${IMG.lassi}" alt="">`;
+const poW=[...document.querySelectorAll('.po-w')];
+scene($('#pour'),p=>{
+ const s1=eIO(range(p,0,.3)),s2=eIO(range(p,.04,.34));const out=range(p,.86,1);
+ $('#poA').style.height=(s1*100)+'vh';$('#poB').style.height=(s2*100)+'vh';
+ $('#poA').style.opacity=$('#poB').style.opacity=(1-range(p,.55,.75)*.65).toFixed(3);
+ const sp=eOut(range(p,.26,.48));$('#poSplash').style.transform=`translateX(-50%) scale(${(sp*(1+out*.2)).toFixed(3)})`;$('#poSplash').style.opacity=(1-out).toFixed(3);
+ poW.forEach((w,i)=>{const q=eOut(range(p,.3+i*.09,.5+i*.09));w.style.opacity=(q*(1-out)).toFixed(3);w.style.transform=`translateY(${((1-q)*50-out*40).toFixed(1)}px) scale(${(.9+.1*q).toFixed(3)})`;const b=(1-q)*12+out*10;w.style.filter=(w.classList.contains('f')?'drop-shadow(0 12px 30px rgba(0,0,0,.6)) ':'')+(b>.3?`blur(${b.toFixed(1)}px)`:'')||'none'});
+ ['#poS1','#poS2','#poS3'].forEach((id,i)=>{const q=eOut(range(p,.55+i*.06,.78+i*.06));const e=$(id);e.style.opacity=(q*(1-out)).toFixed(3);e.style.transform=`translateY(${((1-q)*80+Math.sin(T+i)*6).toFixed(1)}px) rotate(${((1-q)*(i%2?14:-14)+Math.sin(T*.8+i)*2).toFixed(1)}deg)`});
+});
+
+/* ================= 11. QUOTE ================= */
+const qtEl=$('#qtText');"“No handi leaves the kitchen until it has rested ten minutes off the fire.”".split(' ').forEach(w=>{const it=/rested|ten|minutes/.test(w);qtEl.append(mk('span','w'+(it?' it':''),w),' ')});
+const qtW=[...qtEl.children];scene($('#quote'),p=>{const n=Math.floor(range(p,.08,.7)*(qtW.length+1));qtW.forEach((w,i)=>w.classList.toggle('on',i<n))});
+
+/* ================= 12. FOOTER ================= */
+const visit=$('#visit');const nums=[...visit.querySelectorAll('[data-n]')];
+scene(visit,p=>{if(p>.1)visit.classList.add('in');const q=eOut(range(p,.12,.42));nums.forEach(b=>{b.firstChild.nodeValue=Math.round(q*+b.dataset.n)})},'flow');
+
+/* ---------- cursor ---------- */
+const cur=$('#cursor');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my,fxp=mx,fyp=my;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;cur.style.opacity=1});
+document.querySelectorAll('a,button,.m-nav li').forEach(a=>{a.addEventListener('mouseenter',()=>cur.classList.add('big'));a.addEventListener('mouseleave',()=>cur.classList.remove('big'))});
+
+/* ---------- loop ---------- */
+const navEl=$('#nav');
+addEventListener('resize',measure);addEventListener('load',measure);measure();setTimeout(measure,600);
+if(document.fonts)document.fonts.ready.then(measure);
+const t0=performance.now();
+function frame(now){
+ T=(now-t0)/1000;intro=eOut(clamp((T-.15)/1.3));
+ const y=scrollY;
+ scenes.forEach(sc=>{
+  let raw;if(sc.mode==='sticky')raw=clamp((y-sc.top)/Math.max(1,sc.h-vh));else raw=clamp((y-sc.top+vh)/(sc.h+vh));
+  sc.s+= (raw-sc.s)*.11;if(Math.abs(raw-sc.s)<1e-4)sc.s=raw;
+  const vis=y+vh>sc.top-50&&y<sc.top+sc.h+50;
+  if(vis)sc.render(sc.s);
+ });
+ navEl.classList.toggle('on',y>scenes[0].top+scenes[0].h-vh*.6);
+ cx+=(mx-cx)*.22;cy+=(my-cy)*.22;cur.style.transform=`translate3d(${cx}px,${cy}px,0)`;
+ fxp+=(mx-fxp)*.12;fyp+=(my-fyp)*.12;tbFloat.style.left=fxp+'px';tbFloat.style.top=fyp+'px';
+ requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
